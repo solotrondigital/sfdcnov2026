@@ -54,6 +54,12 @@ gh repo create testsfdc \
  git push -u origin main
 
 
+git checkout -b us1_automation
+
+
+git pull origin us1_automation
+
+
 
 
 
