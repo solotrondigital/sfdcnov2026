@@ -31,6 +31,7 @@
 		<members>Fashion_Inventory__c</members>
 		<members>Fashion_Order_Item__c</members>
 		<members>Fashion_Order__c</members>
+		<members>Fashion_Payment__c</members>
 		<members>Fashion_Product_Variant__c</members>
 		<members>Fashion_Product__c</members>
 		<name>CustomObject</name>
