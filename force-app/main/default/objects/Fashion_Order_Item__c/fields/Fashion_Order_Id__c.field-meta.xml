@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fashion_Order_Id__c</fullName>
+    <label>Fashion Order Id</label>
+    <referenceTo>Fashion_Order__c</referenceTo>
+    <relationshipLabel>Fashion Order Items</relationshipLabel>
+    <relationshipName>Fashion_Order_Items</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

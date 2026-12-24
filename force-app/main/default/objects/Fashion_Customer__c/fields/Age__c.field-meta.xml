@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Age__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    ISBLANK(DOB__c),
+    &quot;&quot;,
+    TEXT(
+        FLOOR(
+            (
+                (YEAR(TODAY()) - YEAR(DOB__c)) * 12 +
+                MONTH(TODAY()) - MONTH(DOB__c) -
+                IF(DAY(TODAY()) &lt; DAY(DOB__c), 1, 0)
+            ) / 12
+        )
+    ) &amp; &quot; Years, &quot; &amp;
+    TEXT(
+        MOD(
+            (YEAR(TODAY()) - YEAR(DOB__c)) * 12 +
+            MONTH(TODAY()) - MONTH(DOB__c) -
+            IF(DAY(TODAY()) &lt; DAY(DOB__c), 1, 0),
+            12
+        )
+    ) &amp; &quot; Months, &quot; &amp;
+    TEXT(
+        TODAY() -
+        ADDMONTHS(
+            DOB__c,
+            (YEAR(TODAY()) - YEAR(DOB__c)) * 12 +
+            MONTH(TODAY()) - MONTH(DOB__c) -
+            IF(DAY(TODAY()) &lt; DAY(DOB__c), 1, 0)
+        )
+    ) &amp; &quot; Days&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Age</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

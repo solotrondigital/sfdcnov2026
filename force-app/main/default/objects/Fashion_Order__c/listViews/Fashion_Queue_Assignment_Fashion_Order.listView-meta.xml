@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fashion_Queue_Assignment_Fashion_Order</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Fashion Queue Assignment</label>
+    <queue>Fashion_Queue_Assignment</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>
